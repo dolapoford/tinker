@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap");
+
+@theme {
+  --color-primary: #f1c40f;
+  --color-background-dark: #050505;
+  --color-border-muted: #1a1a1a;
+  --font-family-display: "Space Grotesk", sans-serif;
+  --font-family-mono: "IBM Plex Mono", monospace;
+  --radius: 0.125rem;
+  --radius-lg: 0.25rem;
+  --radius-xl: 0.5rem;
+  --radius-full: 0.75rem;
+}
+
+body {
+  background-image:
+    linear-gradient(to right, #121212 1px, transparent 1px),
+    linear-gradient(to bottom, #121212 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+.glow-soft {
+  box-shadow: 0 0 20px rgba(241, 196, 15, 0.15);
+}
+
+.glow-hover:hover {
+  box-shadow: 0 0 30px rgba(241, 196, 15, 0.25);
+  border-color: #f1c40f;
+}
+
+.home-bg {
+  background-image: url(/tin.png);
+  background-size: cover;
+  background-position: center;
+}
+
+.gradient-text {
+background: hsla(48, 84%, 47%, 1);
+
+background: linear-gradient(90deg, hsla(48, 84%, 47%, 1) 30%, hsla(0, 0%, 100%, 1) 100%);
+
+background: -moz-linear-gradient(90deg, hsla(48, 84%, 47%, 1) 30%, hsla(0, 0%, 100%, 1) 100%);
+
+background: -webkit-linear-gradient(90deg, hsla(48, 84%, 47%, 1) 30%, hsla(0, 0%, 100%, 1) 100%);
+
+filter: progid: DXImageTransform.Microsoft.gradient( startColorstr="#DFB613", endColorstr="#FFFFFF", GradientType=1 );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-bg {
+  /* background: #FFFFFF;
+background: radial-gradient(circle, rgba(255, 255, 255, 1) 0%, rgba(0, 0, 0, 0.5) 100%); */
+
+  /* background: hsla(0, 0%, 100%, 1);
+
+background: radial-gradient(circle, hsla(0, 0%, 100%, 1) 0%, hsla(232, 59%, 10%, 1) 50%);
+
+background: -moz-radial-gradient(circle, hsla(0, 0%, 100%, 1) 0%, hsla(232, 59%, 10%, 1) 50%);
+
+background: -webkit-radial-gradient(circle, hsla(0, 0%, 100%, 1) 0%, hsla(232, 59%, 10%, 1) 50%);
+
+filter: progid: DXImageTransform.Microsoft.gradient( startColorstr="#FFFFFF", endColorstr="#0A0E27", GradientType=1 ); */
+
+  background: #ffff;
+}
+
+
+/* .how-it-works-bg {
+  background-image: url(/bg.jpg);
+  background-size: contain;
+  background-position: center;
+} */
+
+.blend-gradient{
+background: #FFFFFF;
+background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(24, 29, 53, 1) 100%);
+}
